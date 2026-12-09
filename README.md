@@ -367,6 +367,7 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python).
 * [Inventree](https://github.com/inventree/InvenTree) - Open source inventory management system.
 * [TradeGecko](https://tradegecko.com) - Inventory and order management platform.
 * [Zoho Inventory](https://zoho.com/inventory) - Online inventory management software.
+* [Seller Tool Shed Inventory Spreadsheet](https://sellertoolshed.com/inventory-spreadsheet-template/) - Generate a stock tracking sheet for items, costs and reorder levels.
 
 ## Knowledge Management & Documentation
 
