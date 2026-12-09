@@ -432,6 +432,7 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python).
 
 * [Brevity](http://brevity.ga) - Text shortening and optimization tool.
 * [Byword 2](https://bywordapp.com) - Markdown writing application for Mac and iOS.
+* [Photo Tool Shed Image Resizer](https://phototoolshed.com/image-resizer/) - Resize a batch of photos by width or height in the browser.
 * [Headline Analyzer](http://coschedule.com/headline-analyzer) - Optimize headlines for engagement.
 
 ## Password Management
