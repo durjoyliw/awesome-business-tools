@@ -587,6 +587,7 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python).
 ### Incubators & Accelerators
 
 * [500 Startups](https://500.co) - Global venture capital firm and accelerator.
+* [Creditable](https://creditable.vc/apply) - Builder program offering selected founders a funded $200/month AI plan, a peer network and help with eligible credits under a separate 7% equity agreement.
 * [Plug and Play](https://plugandplaytechcenter.com) - Innovation platform and accelerator.
 * [Techstars](https://techstars.com) - Worldwide network helping entrepreneurs succeed.
 * [Y Combinator](https://ycombinator.com) - Startup accelerator and early-stage fund.
