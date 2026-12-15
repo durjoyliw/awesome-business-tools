@@ -273,6 +273,7 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python).
 * [Drip](https://drip.com) - E-commerce CRM and email marketing platform.
 * [Elastic Email](https://elasticemail.com) - Email delivery service for developers.
 * [EmailOctopus](https://emailoctopus.com) - Cost-effective email marketing platform.
+* [FairValid](https://fairvalid.com/) - Hosted email-verification web app and API for supplied contact lists, with an account and 300 monthly free credits shared with FairMatch before paid additional use.
 * [Flodesk](https://flodesk.com) - Design-focused email marketing platform.
 * [GetResponse](https://getresponse.com) - Email marketing and automation platform.
 * [Klaviyo](https://klaviyo.com) - Email marketing and SMS platform for e-commerce.
