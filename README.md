@@ -591,6 +591,10 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python).
 * [Techstars](https://techstars.com) - Worldwide network helping entrepreneurs succeed.
 * [Y Combinator](https://ycombinator.com) - Startup accelerator and early-stage fund.
 
+### Business Calculators
+
+* [SmartBizCalc](https://smartbizcalc.com) - Free collection of 800+ calculators for small business owners — cost estimators, tax tools (self-employment, 1099, payroll), pricing calculators, break-even analysis, and legal cost guides. No signup required.
+
 ### Learning Resources
 
 #### Books
