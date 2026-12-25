@@ -367,6 +367,7 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python).
 * [Inventree](https://github.com/inventree/InvenTree) - Open source inventory management system.
 * [TradeGecko](https://tradegecko.com) - Inventory and order management platform.
 * [Zoho Inventory](https://zoho.com/inventory) - Online inventory management software.
+* [DigiSkala Inventory Reorder Point Calculator](https://digiskala.com/inventory-reorder-point-calculator/) – Free calculator for reorder point, days of stock cover, safety stock and suggested order quantity from daily sales, lead time and current stock.
 
 ## Knowledge Management & Documentation
 
