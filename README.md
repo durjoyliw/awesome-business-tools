@@ -546,6 +546,7 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python).
 * [Outreach](https://outreach.io) - Sales engagement and automation platform.
 * [Pipedrive](https://pipedrive.com) - Sales CRM and pipeline management.
 * [Salesforce](https://salesforce.com) - Customer relationship management platform.
+* [Leadsets](https://www.leadsets.ai) - B2B contact data API and remote MCP server for AI agents.
 
 ## Search Engine Optimization
 
