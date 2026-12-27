@@ -426,6 +426,7 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python).
 * [Hootsuite](https://hootsuite.com) - Social media management and analytics.
 * [Later](https://later.com) - Visual marketing platform for social media.
 * [ManageFlitter](https://manageflitter.com) - Twitter management and analytics tools.
+* [Sofia](https://www.sofia-post.com/en) - Turn a photo sent over WhatsApp into a social post and schedule it after review.
 * [Sprout Social](https://sproutsocial.com) - Social media management and optimization.
 
 ### Content Creation Tools
